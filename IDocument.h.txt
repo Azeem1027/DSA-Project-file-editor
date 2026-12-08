@@ -1,0 +1,16 @@
+class Document {
+public:
+    bool loadFromFile(const std::string& filename);
+    bool saveToFile(const std::string& filename);
+
+    void insertChar(char c);
+    void deleteChar();          // Backspace (merges with previous line if at col 0)
+    void insertNewline();       // Enter (splits current line into two DLL nodes)
+    void moveCursor(int dRow, int dCol);
+
+    int getCursorRow() const;
+    int getCursorCol() const;
+    int getLineCount() const;
+    std::string getLineText(int row) const;          // Used by Renderer
+    std::vector<std::string> getAllLines() const;    // Used by SearchEngine (KMP & Trie)
+};
