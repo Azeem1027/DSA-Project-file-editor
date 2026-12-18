@@ -10,20 +10,20 @@ Neither partner edits the other's files. Only `IDocument.h` is shared and frozen
 
 ```text
 cli-editor/
-├── README.md                  # This temporary development guide
-├── IDocument.h                # SHARED CONTRACT (Frozen on Day 1)
+├── README.md                  # Project Structure
+├── IDocument.h                # Document to be processed
 │
-│   === HAIDER'S FILES (Core Editing Engine & History) ===
+│    HAIDER Contribution
+|    Core Editing Engine & History
 ├── GapBuffer.h / .cpp         # Active line text buffer
 ├── UndoManager.h / .cpp       # Undo / Redo command history
 ├── Document.h / .cpp          # Multi-line document & File I/O (inherits IDocument)
-├── test_engine.cpp            # Haider's private unit tests (not included in final build)
 │
-│   === AZEEM'S FILES (Search, Intelligence & Terminal UI) ===
-├── SearchEngine.h / .cpp      # Find/Replace & Word Autocomplete
-├── Renderer.h / .cpp          # Full-screen ANSI terminal rendering & syntax colors
-├── main.cpp                   # Raw keyboard input loop & shortcut routing
-└── MockDocument.h             # Azeem's temporary dummy class (swapped out at merge)
+│   AZEEM FILES
+|   Search, Intelligence & Terminal UI
+├── SearchEngine.h / .cpp      # Find/Replace and Word Suggestion
+├── Renderer.h / .cpp          # Full-screen ANSI terminal rendering and syntax colors
+├── main.cpp                   # Raw keyboard input loop and handling
 ```
 
 ---
