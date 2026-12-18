@@ -3,16 +3,16 @@
 #include <iostream>
 #include <string>
 
-#include "MockDocument.h"
-// #include "Document.h"
+// #include "MockDocument.h"
+#include "Document.h"
 
 using namespace std;
 int main(int argc, char* argv[]) {
     string filename = (argc > 1) ? argv[1] : "untitled.cpp";
 
     // MERGE SWAP (Change MockDocument -> Document at merge)
-    MockDocument doc;
-    // Document doc;
+    // MockDocument doc;
+    Document doc;
 
     if (argc > 1) {
         doc.loadFromFile(filename);
